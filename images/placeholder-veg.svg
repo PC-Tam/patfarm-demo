@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Ảnh minh họa nông sản PAT Farm đang cập nhật">
+  <rect width="400" height="400" fill="#EEF6F1"/>
+  <rect x="24" y="24" width="352" height="352" rx="16" fill="none" stroke="#D9E2DC" stroke-width="2" stroke-dasharray="8 6"/>
+  <g transform="translate(200,175)" fill="none" stroke="#164E35" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-36 32C-36 2 -14 -24 28 -32C32 8 10 38 -20 40C-28 40 -36 38 -36 32Z" fill="#D8EDE1"/>
+    <path d="M-36 32L14 -18"/>
+    <path d="M-12 8L4 14"/>
+    <path d="M2 -6L16 -2"/>
+  </g>
+  <text x="200" y="256" text-anchor="middle" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="16" font-weight="600" fill="#164E35">PAT Farm · Đà Lạt</text>
+  <text x="200" y="282" text-anchor="middle" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="13" fill="#4A5A50">Ảnh thật đang được cập nhật</text>
+</svg>
